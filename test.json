@@ -1,27 +1,34 @@
 {
- "code": 9,
- "name": "1.6.1",
+ "code": 10,
+ "name": "1.6.2",
  "min": 26,
  "news": [
+  "The menu shows which Wont you have, and leads to the videos.",
   "Saying “I drank two glasses of water” counts two, not four.",
   "Pounds you save or spend are money now, not weight."
  ],
  "app": {
-  "file": "Wont-1.6.1-9.apk",
-  "size": 73151997,
-  "sum": "90f215e71bf63dc8e45236ee838fd170dab5d58ce139dddd3f865e1f678bd77c"
+  "file": "Wont-1.6.2-10.apk",
+  "size": 73152269,
+  "sum": "7363774cb4e6ae0a0d79418bf8b755f6aabc7032b825526d4f6e6df37d1a50e4"
  },
  "small": {
+  "9": {
+   "file": "9-to-10.wont",
+   "size": 710186,
+   "sum": "55aab662166cec110745115dee1c6c84fb49085544dee8be9aa716c3c644eb46",
+   "of": "90f215e71bf63dc8e45236ee838fd170dab5d58ce139dddd3f865e1f678bd77c"
+  },
   "8": {
-   "file": "8-to-9.wont",
-   "size": 860391,
-   "sum": "1ede52258767a4807562670d909a1ea535da6aa7d78821e841684f264a34f873",
+   "file": "8-to-10.wont",
+   "size": 860153,
+   "sum": "7083a44c0d54e962f4e62ae96f613116bf179a3737f13ef8ffb5acb7b03eddac",
    "of": "e1cb7ae7ce98dc313b1ec9022694219520045eabc1d72730592be7ca3183e383"
   },
   "7": {
-   "file": "7-to-9.wont",
-   "size": 860400,
-   "sum": "906bb9377eba4db8bc87e3c1ce01288fe3ac9ab2087ecec3c88c91b55e1c3830",
+   "file": "7-to-10.wont",
+   "size": 860156,
+   "sum": "f977178cd34038fe4499c07e1f25645d5831932cc0dce756389909870b96f006",
    "of": "ef5166eba6ed3c622334fbc90213afce9c66ab9945c5ff9a4fa5453ab8c3eda5"
   }
  }
