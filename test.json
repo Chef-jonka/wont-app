@@ -1,41 +1,41 @@
 {
- "code": 11,
- "name": "1.6.3",
+ "code": 12,
+ "name": "1.6.4",
  "min": 26,
  "news": [
   "A lost phone no longer takes your board with it, if your phone’s backup is on.",
-  "Import and Export are now in Settings, under Your data. The videos are in the menu.",
-  "Saying “I drank two glasses of water” counts two, not four."
+  "Import and Export are now under Your data in the menu. The videos are there too.",
+  "When there is a new Wont, the menu turns green and you hear of it once."
  ],
  "app": {
-  "file": "Wont-1.6.3-11.apk",
-  "size": 73152541,
-  "sum": "785635b38f30e2bb826c831514d5e8adcbf1137d7946575bcc93fb27f3372454"
+  "file": "Wont-1.6.4-12.apk",
+  "size": 73153909,
+  "sum": "01f8bc55ecae9d5a788435897ef225890f16de155cd5250facfa6093c3641159"
  },
  "small": {
+  "11": {
+   "file": "11-to-12.wont",
+   "size": 862105,
+   "sum": "9b5c5e6eda38fd8234bb4a115753652063fd54e9169a0d6b3b63da0f4e021410",
+   "of": "785635b38f30e2bb826c831514d5e8adcbf1137d7946575bcc93fb27f3372454"
+  },
   "10": {
-   "file": "10-to-11.wont",
-   "size": 711054,
-   "sum": "acb589d7e1f201d1cb35b674fa55cb2e7e6695d32bb11244dc27008cd59ca46c",
+   "file": "10-to-12.wont",
+   "size": 862786,
+   "sum": "b07276d1331024c5be43a9348aa2050af736fd573351cb7a98f2b80efddc84dd",
    "of": "7363774cb4e6ae0a0d79418bf8b755f6aabc7032b825526d4f6e6df37d1a50e4"
   },
   "9": {
-   "file": "9-to-11.wont",
-   "size": 711059,
-   "sum": "9a80453fe309847db4189a28bf96aad733faa3f24e3bef9d47e001ff95c4e0e1",
+   "file": "9-to-12.wont",
+   "size": 862794,
+   "sum": "ffebff9ba303ae12152293b2b9b31eede702c4cddb9a53bb648f8280ddf0fe88",
    "of": "90f215e71bf63dc8e45236ee838fd170dab5d58ce139dddd3f865e1f678bd77c"
   },
   "8": {
-   "file": "8-to-11.wont",
-   "size": 861254,
-   "sum": "a11a90ed3a85e7fea9809d4c19b0b49fd0a8d1b800635700d0e195fdcea688b7",
+   "file": "8-to-12.wont",
+   "size": 862786,
+   "sum": "faff21e96cb078ecdb859399f62f2b02e67a239018e6011b46c0227957e3f0d3",
    "of": "e1cb7ae7ce98dc313b1ec9022694219520045eabc1d72730592be7ca3183e383"
-  },
-  "7": {
-   "file": "7-to-11.wont",
-   "size": 861262,
-   "sum": "f68e30f45b2d1b4619f78782c3ce4b4f25f9f66531f5ab82f1de9f63d067dc2e",
-   "of": "ef5166eba6ed3c622334fbc90213afce9c66ab9945c5ff9a4fa5453ab8c3eda5"
   }
  }
 }
