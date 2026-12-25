@@ -1,20 +1,27 @@
 {
- "code": 8,
- "name": "1.6",
+ "code": 9,
+ "name": "1.6.1",
  "min": 26,
  "news": [
-  "Whoever is new begins with everything on. Your own switches stay as they are."
+  "Saying “I drank two glasses of water” counts two, not four.",
+  "Pounds you save or spend are money now, not weight."
  ],
  "app": {
-  "file": "Wont-1.6-8.apk",
-  "size": 73151213,
-  "sum": "e1cb7ae7ce98dc313b1ec9022694219520045eabc1d72730592be7ca3183e383"
+  "file": "Wont-1.6.1-9.apk",
+  "size": 73151997,
+  "sum": "90f215e71bf63dc8e45236ee838fd170dab5d58ce139dddd3f865e1f678bd77c"
  },
  "small": {
+  "8": {
+   "file": "8-to-9.wont",
+   "size": 860391,
+   "sum": "1ede52258767a4807562670d909a1ea535da6aa7d78821e841684f264a34f873",
+   "of": "e1cb7ae7ce98dc313b1ec9022694219520045eabc1d72730592be7ca3183e383"
+  },
   "7": {
-   "file": "7-to-8.wont",
-   "size": 859545,
-   "sum": "9c296309cf1aaaae25aa429779cd7cda92ae850a032b4ec127018a96c7a31def",
+   "file": "7-to-9.wont",
+   "size": 860400,
+   "sum": "906bb9377eba4db8bc87e3c1ce01288fe3ac9ab2087ecec3c88c91b55e1c3830",
    "of": "ef5166eba6ed3c622334fbc90213afce9c66ab9945c5ff9a4fa5453ab8c3eda5"
   }
  }
