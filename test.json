@@ -1,34 +1,40 @@
 {
- "code": 10,
- "name": "1.6.2",
+ "code": 11,
+ "name": "1.6.3",
  "min": 26,
  "news": [
-  "The menu shows which Wont you have, and leads to the videos.",
-  "Saying “I drank two glasses of water” counts two, not four.",
-  "Pounds you save or spend are money now, not weight."
+  "A lost phone no longer takes your board with it, if your phone’s backup is on.",
+  "Import and Export are now in Settings, under Your data. The videos are in the menu.",
+  "Saying “I drank two glasses of water” counts two, not four."
  ],
  "app": {
-  "file": "Wont-1.6.2-10.apk",
-  "size": 73152269,
-  "sum": "7363774cb4e6ae0a0d79418bf8b755f6aabc7032b825526d4f6e6df37d1a50e4"
+  "file": "Wont-1.6.3-11.apk",
+  "size": 73152541,
+  "sum": "785635b38f30e2bb826c831514d5e8adcbf1137d7946575bcc93fb27f3372454"
  },
  "small": {
+  "10": {
+   "file": "10-to-11.wont",
+   "size": 711054,
+   "sum": "acb589d7e1f201d1cb35b674fa55cb2e7e6695d32bb11244dc27008cd59ca46c",
+   "of": "7363774cb4e6ae0a0d79418bf8b755f6aabc7032b825526d4f6e6df37d1a50e4"
+  },
   "9": {
-   "file": "9-to-10.wont",
-   "size": 710186,
-   "sum": "55aab662166cec110745115dee1c6c84fb49085544dee8be9aa716c3c644eb46",
+   "file": "9-to-11.wont",
+   "size": 711059,
+   "sum": "9a80453fe309847db4189a28bf96aad733faa3f24e3bef9d47e001ff95c4e0e1",
    "of": "90f215e71bf63dc8e45236ee838fd170dab5d58ce139dddd3f865e1f678bd77c"
   },
   "8": {
-   "file": "8-to-10.wont",
-   "size": 860153,
-   "sum": "7083a44c0d54e962f4e62ae96f613116bf179a3737f13ef8ffb5acb7b03eddac",
+   "file": "8-to-11.wont",
+   "size": 861254,
+   "sum": "a11a90ed3a85e7fea9809d4c19b0b49fd0a8d1b800635700d0e195fdcea688b7",
    "of": "e1cb7ae7ce98dc313b1ec9022694219520045eabc1d72730592be7ca3183e383"
   },
   "7": {
-   "file": "7-to-10.wont",
-   "size": 860156,
-   "sum": "f977178cd34038fe4499c07e1f25645d5831932cc0dce756389909870b96f006",
+   "file": "7-to-11.wont",
+   "size": 861262,
+   "sum": "f68e30f45b2d1b4619f78782c3ce4b4f25f9f66531f5ab82f1de9f63d067dc2e",
    "of": "ef5166eba6ed3c622334fbc90213afce9c66ab9945c5ff9a4fa5453ab8c3eda5"
   }
  }
