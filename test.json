@@ -1,41 +1,41 @@
 {
- "code": 12,
- "name": "1.6.4",
+ "code": 13,
+ "name": "1.7",
  "min": 26,
  "news": [
-  "A lost phone no longer takes your board with it, if your phone’s backup is on.",
-  "Import and Export are now under Your data in the menu. The videos are there too.",
-  "When there is a new Wont, the menu turns green and you hear of it once."
+  "Scan a packet: tap the bars next to “What did you eat?”, and what is in it is there.",
+  "What you have scanned once works without internet.",
+  "If nobody knows a product yet, type its numbers once."
  ],
  "app": {
-  "file": "Wont-1.6.4-12.apk",
-  "size": 73153909,
-  "sum": "01f8bc55ecae9d5a788435897ef225890f16de155cd5250facfa6093c3641159"
+  "file": "Wont-1.7-13.apk",
+  "size": 73165181,
+  "sum": "864a2ea59a7b9b1452d32cda19b8918a85cb56886cc7de284d652304733069a5"
  },
  "small": {
+  "12": {
+   "file": "12-to-13.wont",
+   "size": 881306,
+   "sum": "79ad3f73cec0bdbccb4690c70c2a7bbf298fb4d4ddd3faf9927e9f87837af086",
+   "of": "01f8bc55ecae9d5a788435897ef225890f16de155cd5250facfa6093c3641159"
+  },
   "11": {
-   "file": "11-to-12.wont",
-   "size": 862105,
-   "sum": "9b5c5e6eda38fd8234bb4a115753652063fd54e9169a0d6b3b63da0f4e021410",
+   "file": "11-to-13.wont",
+   "size": 881307,
+   "sum": "001c016214dba94d3780f29851168c2265b2770725bdf8d2549a77732da085f8",
    "of": "785635b38f30e2bb826c831514d5e8adcbf1137d7946575bcc93fb27f3372454"
   },
   "10": {
-   "file": "10-to-12.wont",
-   "size": 862786,
-   "sum": "b07276d1331024c5be43a9348aa2050af736fd573351cb7a98f2b80efddc84dd",
+   "file": "10-to-13.wont",
+   "size": 881962,
+   "sum": "a82dffce16dc3f60856556eb85d97a36862b93c072d35f2343088a436c59407f",
    "of": "7363774cb4e6ae0a0d79418bf8b755f6aabc7032b825526d4f6e6df37d1a50e4"
   },
   "9": {
-   "file": "9-to-12.wont",
-   "size": 862794,
-   "sum": "ffebff9ba303ae12152293b2b9b31eede702c4cddb9a53bb648f8280ddf0fe88",
+   "file": "9-to-13.wont",
+   "size": 881966,
+   "sum": "57ca32629191de917276dcee282bffc0a5c267a2aaa17294a117a9ac9a2835bd",
    "of": "90f215e71bf63dc8e45236ee838fd170dab5d58ce139dddd3f865e1f678bd77c"
-  },
-  "8": {
-   "file": "8-to-12.wont",
-   "size": 862786,
-   "sum": "faff21e96cb078ecdb859399f62f2b02e67a239018e6011b46c0227957e3f0d3",
-   "of": "e1cb7ae7ce98dc313b1ec9022694219520045eabc1d72730592be7ca3183e383"
   }
  }
 }
