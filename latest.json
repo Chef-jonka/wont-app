@@ -1,21 +1,21 @@
 {
- "code": 7,
- "name": "1.5.1",
+ "code": 8,
+ "name": "1.6",
  "min": 26,
  "news": [
-  "New versions come inside the app now, with one tap on Update."
+  "Whoever is new begins with everything on. Your own switches stay as they are."
  ],
  "app": {
-  "file": "Wont-1.5.1-7.apk",
-  "size": 73150917,
-  "sum": "ef5166eba6ed3c622334fbc90213afce9c66ab9945c5ff9a4fa5453ab8c3eda5"
+  "file": "Wont-1.6-8.apk",
+  "size": 73151213,
+  "sum": "e1cb7ae7ce98dc313b1ec9022694219520045eabc1d72730592be7ca3183e383"
  },
  "small": {
-  "6": {
-   "file": "6-to-7.wont",
-   "size": 709744,
-   "sum": "f0725d7a3af64885a381821b300460e2a580d850ac3038f660478d2e37352e7b",
-   "of": "609620493f3e07a7f8523ac5aec3e7cfb75854264ac53c62ce8ebd8ab0ff9c4d"
+  "7": {
+   "file": "7-to-8.wont",
+   "size": 859545,
+   "sum": "9c296309cf1aaaae25aa429779cd7cda92ae850a032b4ec127018a96c7a31def",
+   "of": "ef5166eba6ed3c622334fbc90213afce9c66ab9945c5ff9a4fa5453ab8c3eda5"
   }
  }
 }
