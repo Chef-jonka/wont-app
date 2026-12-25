@@ -1,41 +1,39 @@
 {
- "code": 13,
- "name": "1.7",
+ "code": 14,
+ "name": "1.8",
  "min": 26,
  "news": [
-  "Scan a packet: tap the bars next to “What did you eat?”, and what is in it is there.",
-  "What you have scanned once works without internet.",
-  "If nobody knows a product yet, type its numbers once."
+  "Wont has moved into a new app. This last update shows you the way and takes everything along."
  ],
  "app": {
-  "file": "Wont-1.7-13.apk",
-  "size": 73165181,
-  "sum": "864a2ea59a7b9b1452d32cda19b8918a85cb56886cc7de284d652304733069a5"
+  "file": "Wont-1.8-14.apk",
+  "size": 73303194,
+  "sum": "e5102823f8e0f969262eb30c675868baa77cb41844585beea6473db57d103156"
  },
  "small": {
+  "13": {
+   "file": "13-to-14.wont",
+   "size": 1098783,
+   "sum": "da8e17c1c76351abe359582c9ecbcc7c3406d45480535b5bc3812c8793cd6cc0",
+   "of": "864a2ea59a7b9b1452d32cda19b8918a85cb56886cc7de284d652304733069a5"
+  },
   "12": {
-   "file": "12-to-13.wont",
-   "size": 881306,
-   "sum": "79ad3f73cec0bdbccb4690c70c2a7bbf298fb4d4ddd3faf9927e9f87837af086",
+   "file": "12-to-14.wont",
+   "size": 1106128,
+   "sum": "d4dcf421f1ad77eac382815f97b8dec5db6f38626740c068e2f12b5aaecfdabc",
    "of": "01f8bc55ecae9d5a788435897ef225890f16de155cd5250facfa6093c3641159"
   },
   "11": {
-   "file": "11-to-13.wont",
-   "size": 881307,
-   "sum": "001c016214dba94d3780f29851168c2265b2770725bdf8d2549a77732da085f8",
+   "file": "11-to-14.wont",
+   "size": 1106133,
+   "sum": "5fbec341b769bc092f15cc51cac2830fd13d6175edce112f03499da4d0689518",
    "of": "785635b38f30e2bb826c831514d5e8adcbf1137d7946575bcc93fb27f3372454"
   },
   "10": {
-   "file": "10-to-13.wont",
-   "size": 881962,
-   "sum": "a82dffce16dc3f60856556eb85d97a36862b93c072d35f2343088a436c59407f",
+   "file": "10-to-14.wont",
+   "size": 1106841,
+   "sum": "870e049d4b594e4f3b1a1ecd977dd117e711a169b6594e1f44860af443ef8f3e",
    "of": "7363774cb4e6ae0a0d79418bf8b755f6aabc7032b825526d4f6e6df37d1a50e4"
-  },
-  "9": {
-   "file": "9-to-13.wont",
-   "size": 881966,
-   "sum": "57ca32629191de917276dcee282bffc0a5c267a2aaa17294a117a9ac9a2835bd",
-   "of": "90f215e71bf63dc8e45236ee838fd170dab5d58ce139dddd3f865e1f678bd77c"
   }
  }
 }
