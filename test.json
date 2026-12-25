@@ -1,0 +1,16 @@
+{
+ "code": 14,
+ "name": "1.8",
+ "min": 26,
+ "news": [
+  "There are more widgets now: a slim line, a thin one, a circle, a square, and one that shows only what comes next.",
+  "Menu, then Widgets. One tap puts one on your home screen.",
+  "The donkey is on them, and from eight in the evening it gets angry if something is still open."
+ ],
+ "app": {
+  "file": "Wont-1.8-14.apk",
+  "size": 73303162,
+  "sum": "872b1de48b424f4e82e967869d183e271ac4514fbafbabdd7524dbc04b50fe53"
+ },
+ "small": {}
+}
