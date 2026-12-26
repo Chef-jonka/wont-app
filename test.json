@@ -1,39 +1,39 @@
 {
- "code": 15,
- "name": "1.9",
+ "code": 16,
+ "name": "1.9.1",
  "min": 26,
  "news": [
   "Wont has moved into a new app. This last update shows you the way and takes everything along."
  ],
  "app": {
-  "file": "Wont-1.9-15.apk",
-  "size": 73504770,
-  "sum": "a2705ceead971fae2b275cc86d0c8ad5694fd61db04aed6b1788a0786cf8d8e3"
+  "file": "Wont-1.9.1-16.apk",
+  "size": 73504986,
+  "sum": "7414a77878bb7607e88d6167ee371f96a665a3fef6d77e948d396a11db0c5371"
  },
  "small": {
+  "15": {
+   "file": "15-to-16.wont",
+   "size": 784882,
+   "sum": "5d9dd59bcc700ee0acb0bf20177a3b206d3e52c0b2ea6ca9b5383ab41ce6182c",
+   "of": "a2705ceead971fae2b275cc86d0c8ad5694fd61db04aed6b1788a0786cf8d8e3"
+  },
   "14": {
-   "file": "14-to-15.wont",
-   "size": 1284539,
-   "sum": "3d3b4d1d14c34d2be743e04092b14808ee780479ee51cbad977853b8f7c65f51",
+   "file": "14-to-16.wont",
+   "size": 1285039,
+   "sum": "e183f92bc5c6d7a93439bd4bcc62cdbb1b183b4377ae468e262dba2151c994d2",
    "of": "e5102823f8e0f969262eb30c675868baa77cb41844585beea6473db57d103156"
   },
   "13": {
-   "file": "13-to-15.wont",
-   "size": 1291237,
-   "sum": "1e8dec397a9b2e2e10d66240ef1fd0d8a478d7d61ce7fe68df9aa8acd837bb09",
+   "file": "13-to-16.wont",
+   "size": 1291910,
+   "sum": "57544b3bfee27d4dd7ab67c6d503189842d038affeb954d83a34bb17107084ef",
    "of": "864a2ea59a7b9b1452d32cda19b8918a85cb56886cc7de284d652304733069a5"
   },
   "12": {
-   "file": "12-to-15.wont",
-   "size": 1299597,
-   "sum": "dccdbf6c60a88b9fedc58eae9df99c6cc61ea89732f66ce662d1deaf8cd129e2",
+   "file": "12-to-16.wont",
+   "size": 1300189,
+   "sum": "14dc0dd59ecc259751c4733365f69ae6b4ff69eb30c2f44726ea7e25594f49a0",
    "of": "01f8bc55ecae9d5a788435897ef225890f16de155cd5250facfa6093c3641159"
-  },
-  "11": {
-   "file": "11-to-15.wont",
-   "size": 1299606,
-   "sum": "fef00749805ea9c52390b2c34ba5eb0cc2c0cef56abfe42f96eb92a2906fbcac",
-   "of": "785635b38f30e2bb826c831514d5e8adcbf1137d7946575bcc93fb27f3372454"
   }
  }
 }
