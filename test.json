@@ -1,16 +1,23 @@
 {
- "code": 14,
- "name": "1.8",
+ "code": 15,
+ "name": "1.9",
  "min": 26,
  "news": [
-  "There are more widgets now: a slim line, a thin one, a circle, a square, and one that shows only what comes next.",
-  "Menu, then Widgets. One tap puts one on your home screen.",
-  "The donkey is on them, and from eight in the evening it gets angry if something is still open."
+  "The donkey’s tail ran off. Get your habits done, and it may come back. Tap the number next to the date.",
+  "Four more widgets: round buttons, food, the week, and something you quit. Menu, then Widgets.",
+  "What you quit can count by itself, or when you say so. Then Wont asks you in the evening."
  ],
  "app": {
-  "file": "Wont-1.8-14.apk",
-  "size": 73303162,
-  "sum": "872b1de48b424f4e82e967869d183e271ac4514fbafbabdd7524dbc04b50fe53"
+  "file": "Wont-1.9-15.apk",
+  "size": 73504742,
+  "sum": "bdddd481180574b46b87cbaf1c3f6c8c456a20329b090379c87ee48e9023af9c"
  },
- "small": {}
+ "small": {
+  "14": {
+   "file": "14-to-15.wont",
+   "size": 1284604,
+   "sum": "c5b9de3e960b9259e7c11ef9c5c929a8f3a5d09b033405c2608f5f35209af8bb",
+   "of": "872b1de48b424f4e82e967869d183e271ac4514fbafbabdd7524dbc04b50fe53"
+  }
+ }
 }
