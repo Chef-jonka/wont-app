@@ -1,22 +1,27 @@
 {
- "code": 15,
- "name": "1.9",
+ "code": 17,
+ "name": "1.9.2",
  "min": 26,
  "news": [
-  "The donkey’s tail ran off. Get your habits done, and it may come back. Tap the number next to the date.",
-  "Four more widgets: round buttons, food, the week, and something you quit. Menu, then Widgets.",
-  "What you quit can count by itself, or when you say so. Then Wont asks you in the evening."
+  "The little message with Undo goes away when you swipe it left. What you added stays.",
+  "A calorie goal can count for your day. Look under Food, then Goal."
  ],
  "app": {
-  "file": "Wont-1.9-15.apk",
-  "size": 73504742,
-  "sum": "bdddd481180574b46b87cbaf1c3f6c8c456a20329b090379c87ee48e9023af9c"
+  "file": "Wont-1.9.2-17.apk",
+  "size": 73507318,
+  "sum": "bb18798cc4691c6777711d872b5b2967fb804da261a623b26153fee74f3c61d8"
  },
  "small": {
+  "15": {
+   "file": "15-to-17.wont",
+   "size": 942401,
+   "sum": "38684cabd7e2e455db2e8922ffac4a334070b35ef934af1faae8a524a6a22d9c",
+   "of": "bdddd481180574b46b87cbaf1c3f6c8c456a20329b090379c87ee48e9023af9c"
+  },
   "14": {
-   "file": "14-to-15.wont",
-   "size": 1284604,
-   "sum": "c5b9de3e960b9259e7c11ef9c5c929a8f3a5d09b033405c2608f5f35209af8bb",
+   "file": "14-to-17.wont",
+   "size": 1286931,
+   "sum": "4513096b3bd48fcd86cf12f60081f214f9072807f130f73fa8d7605567811bf1",
    "of": "872b1de48b424f4e82e967869d183e271ac4514fbafbabdd7524dbc04b50fe53"
   }
  }
