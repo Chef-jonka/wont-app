@@ -1,34 +1,40 @@
 {
- "code": 18,
- "name": "1.9.3",
+ "code": 19,
+ "name": "1.9.4",
  "min": 26,
  "news": [
-  "Recipes: write down what goes in, cut it into slices, and add just what you ate. Look under Food, then Foods.",
-  "The little message with Undo goes away when you swipe it left. What you added stays.",
-  "A calorie goal can count for your day. Look under Food, then Goal."
+  "Making a routine is easier: Wont asks one short question at a time.",
+  "Anything can have parts that take turns, like Words and Speaking for a language.",
+  "You can also open a plan from a file. Typing and saying it still work."
  ],
  "app": {
-  "file": "Wont-1.9.3-18.apk",
-  "size": 73513166,
-  "sum": "826f84eedb216ceac028bc3c4e6f87f2da62346ebd296beecb26b279797fda3f"
+  "file": "Wont-1.9.4-19.apk",
+  "size": 73526166,
+  "sum": "86a54d837cbaf5db4e19361455377c5e699092a7bdee09a32e42895403559d8e"
  },
  "small": {
+  "18": {
+   "file": "18-to-19.wont",
+   "size": 805221,
+   "sum": "5273b4ba2fcb3fc515140c42e8961104d31c68bd7f39e46c190327b37f235e64",
+   "of": "826f84eedb216ceac028bc3c4e6f87f2da62346ebd296beecb26b279797fda3f"
+  },
   "17": {
-   "file": "17-to-18.wont",
-   "size": 948578,
-   "sum": "344e97e0fedbab5fb73e319ecf776fcab691b7cad34a6a15e4841ed46c4e22d4",
+   "file": "17-to-19.wont",
+   "size": 961506,
+   "sum": "ade057b194337388aef2710294e5715ff3534a77eb36dcd1986b84f853d017a6",
    "of": "bb18798cc4691c6777711d872b5b2967fb804da261a623b26153fee74f3c61d8"
   },
   "15": {
-   "file": "15-to-18.wont",
-   "size": 948577,
-   "sum": "541cfc2fddefe6ba9e47fb335b6ad59fc24b3f58fdf06a2a7a19954d306523f1",
+   "file": "15-to-19.wont",
+   "size": 961506,
+   "sum": "05c52c5b36196ce7958ad60e0e841860b62ffd317dea643692453f831339dc2a",
    "of": "bdddd481180574b46b87cbaf1c3f6c8c456a20329b090379c87ee48e9023af9c"
   },
   "14": {
-   "file": "14-to-18.wont",
-   "size": 1292847,
-   "sum": "b6d7462de20bccb601a1457fcaa0b5d94030a1d0e3897dee5097976d2e539065",
+   "file": "14-to-19.wont",
+   "size": 1305669,
+   "sum": "baffd7a9da15f6fd1e8fd0ca969f0233645672b9bb3983c094bdcee332c911f1",
    "of": "872b1de48b424f4e82e967869d183e271ac4514fbafbabdd7524dbc04b50fe53"
   }
  }
