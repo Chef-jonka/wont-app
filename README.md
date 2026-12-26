@@ -33,6 +33,8 @@ You need a phone with Android 8 or newer. No iPhones, sorry. The donkey looked i
 3. Your phone asks whether you know and trust the person who makes Wont. Say yes, and you get a long code.
 4. Copy all of it, send it to your friend, and wait until they say it is done.
 
+**Nobody sent you?** You found a donkey on the internet, well done. Come to **[our Discord](https://discord.gg/dXEEYXNAxA)** and ask for a link in "general". There is room for 50 phones, so it is first come, first served.
+
 <details>
 <summary><b>Why on earth is there a code?</b></summary>
 
@@ -60,11 +62,11 @@ The new Wont is an app of its own, so it does not go over the old one. Everythin
 5. Look whether everything is there. Then put your widgets on the home screen again, and say goodbye to Old Wont.
 
 ## How it works
-Seven short videos, one for each part: **[How Wont works](https://www.youtube.com/playlist?list=PLFjKtIINfR9Y)**. Everything else with the donkey in it is on **[his channel](https://www.youtube.com/@wontapp)**.
+Short videos, one for each part: **[How Wont works](https://www.youtube.com/playlist?list=PLFjKtIINfR9Y)**. Everything else with the donkey in it is on **[his channel](https://www.youtube.com/@wontapp)**.
 
 New versions come inside the app: three dots, **Update**. Once a day Wont looks here whether there is one, and if so the line turns green and you get one notification. One. You can switch both off.
 
-Something broken, missing or silly in the wrong way? Three dots, **Give feedback**. A real person reads it.
+Something broken, missing or silly in the wrong way? Three dots, **Give feedback**. A real person reads it. Or say it on **[Discord](https://discord.gg/dXEEYXNAxA)**, where new versions and finished days live too.
 
 ## If you lose your phone
 Your phone's own backup keeps a locked copy of what you logged in your Google account. For that, turn on **Backup** in the phone's settings and use a screen lock (Android 9 or newer). A new phone needs its own code first. Then set it up from that backup, install Wont, and everything is back. Without a Google account: three dots, **Your data**, and save a copy somewhere safe.
