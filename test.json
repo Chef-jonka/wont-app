@@ -1,41 +1,41 @@
 {
- "code": 19,
- "name": "1.9.4",
+ "code": 20,
+ "name": "1.9.5",
  "min": 26,
  "news": [
-  "Making a routine is easier: Wont asks one short question at a time.",
-  "Anything can have parts that take turns, like Words and Speaking for a language.",
-  "You can also open a plan from a file. Typing and saying it still work."
+  "Food is easier: swipe left to take something out, and add your own foods, meals and recipes in one place.",
+  "Charts show how much you have eaten by what time, next to your usual day.",
+  "New routines ask one short question at a time, and can have parts that take turns."
  ],
  "app": {
-  "file": "Wont-1.9.4-19.apk",
-  "size": 73526166,
-  "sum": "86a54d837cbaf5db4e19361455377c5e699092a7bdee09a32e42895403559d8e"
+  "file": "Wont-1.9.5-20.apk",
+  "size": 73533046,
+  "sum": "221f8643eff499f4de6cdc7006c4647a77568e3a0a697aae0a9f4d42b32c2135"
  },
  "small": {
+  "19": {
+   "file": "19-to-20.wont",
+   "size": 968302,
+   "sum": "71dfa1b214aa1478bdc9eacbedbc9545b591746585cb5c6638cffe8d1060a43c",
+   "of": "86a54d837cbaf5db4e19361455377c5e699092a7bdee09a32e42895403559d8e"
+  },
   "18": {
-   "file": "18-to-19.wont",
-   "size": 805221,
-   "sum": "5273b4ba2fcb3fc515140c42e8961104d31c68bd7f39e46c190327b37f235e64",
+   "file": "18-to-20.wont",
+   "size": 968286,
+   "sum": "a48ca9fcc86babc87e6e1057cba94ddbca0cb7fa40214481bbea89bb0dd5b4b3",
    "of": "826f84eedb216ceac028bc3c4e6f87f2da62346ebd296beecb26b279797fda3f"
   },
   "17": {
-   "file": "17-to-19.wont",
-   "size": 961506,
-   "sum": "ade057b194337388aef2710294e5715ff3534a77eb36dcd1986b84f853d017a6",
+   "file": "17-to-20.wont",
+   "size": 968279,
+   "sum": "f5cc4c589a8d94c44695cead80f14169b4f7c0ae1399f48e4a211c26e2405ac1",
    "of": "bb18798cc4691c6777711d872b5b2967fb804da261a623b26153fee74f3c61d8"
   },
   "15": {
-   "file": "15-to-19.wont",
-   "size": 961506,
-   "sum": "05c52c5b36196ce7958ad60e0e841860b62ffd317dea643692453f831339dc2a",
+   "file": "15-to-20.wont",
+   "size": 968277,
+   "sum": "952bdd7b5acbf00f6e0a6db5af1bc469f91e409c108b0947dbcac65059e529b1",
    "of": "bdddd481180574b46b87cbaf1c3f6c8c456a20329b090379c87ee48e9023af9c"
-  },
-  "14": {
-   "file": "14-to-19.wont",
-   "size": 1305669,
-   "sum": "baffd7a9da15f6fd1e8fd0ca969f0233645672b9bb3983c094bdcee332c911f1",
-   "of": "872b1de48b424f4e82e967869d183e271ac4514fbafbabdd7524dbc04b50fe53"
   }
  }
 }
