@@ -1,41 +1,41 @@
 {
- "code": 24,
- "name": "1.9.8",
+ "code": 25,
+ "name": "1.9.9",
  "min": 26,
  "news": [
-  "A bucket list. Tap the little bucket next to the date and pin up what you want to do one day.",
-  "Put your own photos and notes on things, and keep them together, like all your travel ideas.",
-  "Can’t decide? Pull one out. And when it happened, Manny the donkey stamps it."
+  "The Moody icon, a widget that looks just like the Wont icon. It goes red when it gets late and something is still open, and it sleeps from ten when you are done. You find it under the three dots, Widgets, Show more.",
+  "The green apostrophe by the date has eyes now, and sometimes a mind of its own.",
+  "When you unlock something, it waits on the number until you tap it."
  ],
  "app": {
-  "file": "Wont-1.9.8-24.apk",
-  "size": 97714246,
-  "sum": "5547bfc39b175ec3529a78934d696d9304feb1e96939360a88914c97bf0f6b7b"
+  "file": "Wont-1.9.9-25.apk",
+  "size": 97736030,
+  "sum": "ffa52661d8f69c21144587116cdd605ae568a19e0450fcee16e29c318558adab"
  },
  "small": {
+  "24": {
+   "file": "24-to-25.wont",
+   "size": 1146968,
+   "sum": "230f15e327a3a906d2c437ff85a30560f8cedf23c129228f11a2737e1b9de1cf",
+   "of": "5547bfc39b175ec3529a78934d696d9304feb1e96939360a88914c97bf0f6b7b"
+  },
   "23": {
-   "file": "23-to-24.wont",
-   "size": 1189861,
-   "sum": "9b4f086aa40ed6e82a592c8ac2c53c9056357f4043c39580a707ea0e70c8ba8d",
+   "file": "23-to-25.wont",
+   "size": 1250061,
+   "sum": "981a5aae84845e795cc1309d57f0ff7a0b1f6166ad355133d2b59a720dfe8300",
    "of": "54459952f73db33632db9c8c05345c494c11428a4a5fafe8300d7dc3cf906ed4"
   },
   "22": {
-   "file": "22-to-24.wont",
-   "size": 1189874,
-   "sum": "b102d65cac7785130e79be6f416c532b6a2325d6adb3d5eb81d4d0bfbe43cee8",
+   "file": "22-to-25.wont",
+   "size": 1250080,
+   "sum": "3a670f4abe4afe90a7eca0daba3860d9bff3237af7c163a5a41c4505169fc6de",
    "of": "bfd599aee31bedd1bff7174d80f6ed63b3ce2361ae7413f1d5ca4303718443f6"
   },
   "21": {
-   "file": "21-to-24.wont",
-   "size": 25067419,
-   "sum": "013319f8dfbe976589607921140597b5c8be13c5b772f62343d750cc42547bff",
+   "file": "21-to-25.wont",
+   "size": 25127505,
+   "sum": "99a8706268969b5af107b0bba22b19fff61ba7a4865d3e02a6fb4fe2b4daf9ca",
    "of": "fde406c102af577187b4b7c4ebbcc16638e9199e0673342cd30e2ff7c7039865"
-  },
-  "20": {
-   "file": "20-to-24.wont",
-   "size": 25067418,
-   "sum": "372c9c3b282d00b787b38f5973104e8e375c81cd20c88cf1aab149ffeae9a825",
-   "of": "221f8643eff499f4de6cdc7006c4647a77568e3a0a697aae0a9f4d42b32c2135"
   }
  }
 }
