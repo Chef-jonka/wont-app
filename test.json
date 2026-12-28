@@ -1,5 +1,5 @@
 {
- "code": 25,
+ "code": 26,
  "name": "1.9.9",
  "min": 26,
  "news": [
@@ -8,34 +8,34 @@
   "When you unlock something, it waits on the number until you tap it."
  ],
  "app": {
-  "file": "Wont-1.9.9-25.apk",
-  "size": 97736030,
-  "sum": "ffa52661d8f69c21144587116cdd605ae568a19e0450fcee16e29c318558adab"
+  "file": "Wont-1.9.9-26.apk",
+  "size": 97736130,
+  "sum": "13a1e8392eedb13ff6c970af7d7d612deec5c8b4f5d28daf0d06d5a8962e3d38"
  },
  "small": {
+  "25": {
+   "file": "25-to-26.wont",
+   "size": 939281,
+   "sum": "b30e2719fd5134f83233059d820b925c3f1491ab80fb433f37d1bfd72bebeb9e",
+   "of": "ffa52661d8f69c21144587116cdd605ae568a19e0450fcee16e29c318558adab"
+  },
   "24": {
-   "file": "24-to-25.wont",
-   "size": 1146968,
-   "sum": "230f15e327a3a906d2c437ff85a30560f8cedf23c129228f11a2737e1b9de1cf",
+   "file": "24-to-26.wont",
+   "size": 1147048,
+   "sum": "852cf81341baabdeefb26ec4ce9bd3fda85de84ebacb055f210b83b530a7281f",
    "of": "5547bfc39b175ec3529a78934d696d9304feb1e96939360a88914c97bf0f6b7b"
   },
   "23": {
-   "file": "23-to-25.wont",
-   "size": 1250061,
-   "sum": "981a5aae84845e795cc1309d57f0ff7a0b1f6166ad355133d2b59a720dfe8300",
+   "file": "23-to-26.wont",
+   "size": 1250170,
+   "sum": "db56173c2f788dde8648f043aaa5d099db9e10c538e0f9eda5c8a146c7a691ea",
    "of": "54459952f73db33632db9c8c05345c494c11428a4a5fafe8300d7dc3cf906ed4"
   },
   "22": {
-   "file": "22-to-25.wont",
-   "size": 1250080,
-   "sum": "3a670f4abe4afe90a7eca0daba3860d9bff3237af7c163a5a41c4505169fc6de",
+   "file": "22-to-26.wont",
+   "size": 1250189,
+   "sum": "c0a9a58239de091d53f8276396df0c5f5c2864ee20a4f06efe770c11c19af9a5",
    "of": "bfd599aee31bedd1bff7174d80f6ed63b3ce2361ae7413f1d5ca4303718443f6"
-  },
-  "21": {
-   "file": "21-to-25.wont",
-   "size": 25127505,
-   "sum": "99a8706268969b5af107b0bba22b19fff61ba7a4865d3e02a6fb4fe2b4daf9ca",
-   "of": "fde406c102af577187b4b7c4ebbcc16638e9199e0673342cd30e2ff7c7039865"
   }
  }
 }
