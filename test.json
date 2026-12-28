@@ -1,41 +1,40 @@
 {
- "code": 21,
- "name": "1.9.6",
+ "code": 22,
+ "name": "1.9.7",
  "min": 26,
  "news": [
-  "Goals are easier: the big button ticks off your next step, and your chance is a plain percent.",
-  "Settings, Widgets and Your data are shorter, and start with what you need most.",
-  "A goal no longer gets lost when you add a habit for it, and a date of your own can be read."
+  "Take a picture of a list, and Wont makes goals, habits, a workout or a recipe out of it. You look at everything first.",
+  "The label on a pack works too, in Bulgarian as well. Look for the little camera when you add something."
  ],
  "app": {
-  "file": "Wont-1.9.6-21.apk",
-  "size": 73535446,
-  "sum": "fde406c102af577187b4b7c4ebbcc16638e9199e0673342cd30e2ff7c7039865"
+  "file": "Wont-1.9.7-22.apk",
+  "size": 97578908,
+  "sum": "bfd599aee31bedd1bff7174d80f6ed63b3ce2361ae7413f1d5ca4303718443f6"
  },
  "small": {
+  "21": {
+   "file": "21-to-22.wont",
+   "size": 24775156,
+   "sum": "7a2ca34f03d2dd114754581d860258e89d09e265784cb63fc570142817da1734",
+   "of": "fde406c102af577187b4b7c4ebbcc16638e9199e0673342cd30e2ff7c7039865"
+  },
   "20": {
-   "file": "20-to-21.wont",
-   "size": 970799,
-   "sum": "91bdbe779ab082488e0633b007b811b917c8d78396000ae415770095c3000665",
+   "file": "20-to-22.wont",
+   "size": 24931738,
+   "sum": "745625d1610a81d89c87f330a01199ce086bdc38e278e2258b2dc97f0906f5c0",
    "of": "221f8643eff499f4de6cdc7006c4647a77568e3a0a697aae0a9f4d42b32c2135"
   },
   "19": {
-   "file": "19-to-21.wont",
-   "size": 970812,
-   "sum": "ba67e846b9745516c4c379e2b0a9f50aa9ae66d48cf8d9ee48e0c91f91ee5e08",
+   "file": "19-to-22.wont",
+   "size": 24931747,
+   "sum": "b00f14d5927b872b7e66ab68303fbe05f5856d603049a64960ec30df80337031",
    "of": "86a54d837cbaf5db4e19361455377c5e699092a7bdee09a32e42895403559d8e"
   },
   "18": {
-   "file": "18-to-21.wont",
-   "size": 970795,
-   "sum": "fcd7e0c66a8d29e77607b8a87533929f6523a10bbc6a75d52957572804c523ae",
+   "file": "18-to-22.wont",
+   "size": 24931733,
+   "sum": "5603e6d55681b46df79388fc10ec6fe6d98cb272139d4e82e103ad704725ebef",
    "of": "826f84eedb216ceac028bc3c4e6f87f2da62346ebd296beecb26b279797fda3f"
-  },
-  "17": {
-   "file": "17-to-21.wont",
-   "size": 970796,
-   "sum": "7fb8c46eba8173de6c0061c39ab1c02a9c2da086488fbe0c4a1796997387ba45",
-   "of": "bb18798cc4691c6777711d872b5b2967fb804da261a623b26153fee74f3c61d8"
   }
  }
 }
