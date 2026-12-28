@@ -1,41 +1,46 @@
 {
- "code": 21,
- "name": "1.9.6",
+ "code": 23,
+ "name": "1.9.7",
  "min": 26,
  "news": [
-  "Goals are easier: the big button ticks off your next step, and your chance is a plain percent.",
-  "Settings, Widgets and Your data are shorter, and start with what you need most.",
-  "A goal no longer gets lost when you add a habit for it, and a date of your own can be read."
+  "Take a picture of a list, and Wont makes goals, habits, a workout or a recipe out of it. You look at everything first.",
+  "The label on a pack works too, in Bulgarian as well. Look for the little camera when you add something.",
+  "A timer you forgot asks how long it really was, and a check-in far from the last one asks once.",
+  "Fixed: a number typed in a routine stays on its step. “5.2 km” is 5.2 km.",
+  "Fixed: many sentences, like “10 push-ups less” or “remind me at 9 pm”.",
+  "Fixed: a break keeps the streak of a habit you do a few times a week.",
+  "Fixed: changing litres to ml, or a tick to a timer, keeps your past right.",
+  "Fixed: goals with a past date, Undo, History, and small screens."
  ],
  "app": {
-  "file": "Wont-1.9.6-21.apk",
-  "size": 73535446,
-  "sum": "fde406c102af577187b4b7c4ebbcc16638e9199e0673342cd30e2ff7c7039865"
+  "file": "Wont-1.9.7-23.apk",
+  "size": 97584612,
+  "sum": "54459952f73db33632db9c8c05345c494c11428a4a5fafe8300d7dc3cf906ed4"
  },
  "small": {
+  "22": {
+   "file": "22-to-23.wont",
+   "size": 1051767,
+   "sum": "d32143827966d36c78832c9a4db3a36f9fa968d2931a3726fa867a00fd2c4d77",
+   "of": "bfd599aee31bedd1bff7174d80f6ed63b3ce2361ae7413f1d5ca4303718443f6"
+  },
+  "21": {
+   "file": "21-to-23.wont",
+   "size": 24937380,
+   "sum": "328879909b803ef7515515276a189aa2c82503bbfc4aac6b54b92edad66e05d1",
+   "of": "fde406c102af577187b4b7c4ebbcc16638e9199e0673342cd30e2ff7c7039865"
+  },
   "20": {
-   "file": "20-to-21.wont",
-   "size": 970799,
-   "sum": "91bdbe779ab082488e0633b007b811b917c8d78396000ae415770095c3000665",
+   "file": "20-to-23.wont",
+   "size": 24937372,
+   "sum": "aa7821db0b365dc6ae080ef632533060821c8336bd597bdebdbaeb075de8134d",
    "of": "221f8643eff499f4de6cdc7006c4647a77568e3a0a697aae0a9f4d42b32c2135"
   },
   "19": {
-   "file": "19-to-21.wont",
-   "size": 970812,
-   "sum": "ba67e846b9745516c4c379e2b0a9f50aa9ae66d48cf8d9ee48e0c91f91ee5e08",
+   "file": "19-to-23.wont",
+   "size": 24937390,
+   "sum": "992084d6c7476c2eabf662e6e3b554fc65dce405ecaa397ce0a12e0078d7532d",
    "of": "86a54d837cbaf5db4e19361455377c5e699092a7bdee09a32e42895403559d8e"
-  },
-  "18": {
-   "file": "18-to-21.wont",
-   "size": 970795,
-   "sum": "fcd7e0c66a8d29e77607b8a87533929f6523a10bbc6a75d52957572804c523ae",
-   "of": "826f84eedb216ceac028bc3c4e6f87f2da62346ebd296beecb26b279797fda3f"
-  },
-  "17": {
-   "file": "17-to-21.wont",
-   "size": 970796,
-   "sum": "7fb8c46eba8173de6c0061c39ab1c02a9c2da086488fbe0c4a1796997387ba45",
-   "of": "bb18798cc4691c6777711d872b5b2967fb804da261a623b26153fee74f3c61d8"
   }
  }
 }
