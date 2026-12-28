@@ -17,7 +17,7 @@ And it has a donkey. He is not very fast.
 - **Things you quit.** They count by themselves, or Wont asks you in the evening and you tell the truth. Or not. He is a donkey, not a judge.
 - **Just say it.** "20 push-ups." Done.
 - **Food without the maths.** Type it, say it or scan the barcode.
-- **Twelve widgets.** In the evening, when nothing is done yet, the donkey on them gets a bit red.
+- **Thirteen widgets.** One of them looks just like the icon, and its donkey sleeps once you are done. In the evening, when nothing is done yet, the donkey on them gets a bit red.
 - **A tail to win back.** His ran off. Do your habits, and he may get up from the sofa. After two weeks the tail may even forgive him.
 
 No push-ups were done by the donkey while making this app.
