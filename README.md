@@ -44,7 +44,7 @@ So the code is only your phone telling Google "I know them, it is fine". It does
 </details>
 
 ### 2. Put Wont on it
-1. On the phone, tap **[Download Wont](https://github.com/Chef-jonka/wont-app/raw/habits/Wont.apk)** and open the file when it is there. It is about 70 MB.
+1. On the phone, tap **[Download Wont](https://github.com/Chef-jonka/wont-app/raw/habits/Wont.apk)** and open the file when it is there. It is about 98 MB.
 2. The first time, Android says that your browser may not install apps. Tap **Settings**, turn on **Allow from this source**, go back.
 3. Tap **Install**. If Play Protect wants to scan the app first, let it.
 
