@@ -1,41 +1,41 @@
 {
- "code": 26,
- "name": "1.9.9",
+ "code": 27,
+ "name": "1.9.10",
  "min": 26,
  "news": [
-  "The Moody icon, a widget that looks just like the Wont icon. It goes red when it gets late and something is still open, and it sleeps from ten when you are done. You find it under the three dots, Widgets, Show more.",
-  "The green apostrophe by the date has eyes now, and sometimes a mind of its own.",
-  "When you unlock something, it waits on the number until you tap it."
+  "Start fresh, at the end of Settings. Clear everything, or only your habits, goals, routines, food or bucket list.",
+  "The Moody icon came with 1.9.9, a widget that looks just like the Wont icon and goes red when it gets late. Three dots, Widgets, Show more.",
+  "The green apostrophe by the date has eyes now, and sometimes a mind of its own."
  ],
  "app": {
-  "file": "Wont-1.9.9-26.apk",
-  "size": 97736130,
-  "sum": "13a1e8392eedb13ff6c970af7d7d612deec5c8b4f5d28daf0d06d5a8962e3d38"
+  "file": "Wont-1.9.10-27.apk",
+  "size": 97739002,
+  "sum": "fa96518daa28aac72296bba182c76a1bbad3b5a7fbbb205828f2b4e648681cec"
  },
  "small": {
+  "26": {
+   "file": "26-to-27.wont",
+   "size": 942086,
+   "sum": "0ecc8788799234efb3378621afb5b420ad8edeee3401b9997ae527a7145245a5",
+   "of": "13a1e8392eedb13ff6c970af7d7d612deec5c8b4f5d28daf0d06d5a8962e3d38"
+  },
   "25": {
-   "file": "25-to-26.wont",
-   "size": 939281,
-   "sum": "b30e2719fd5134f83233059d820b925c3f1491ab80fb433f37d1bfd72bebeb9e",
+   "file": "25-to-27.wont",
+   "size": 942086,
+   "sum": "e3e67b49bc1935287aab6b8f1f05158f6722aa246e2f81204ef34c6786d9c245",
    "of": "ffa52661d8f69c21144587116cdd605ae568a19e0450fcee16e29c318558adab"
   },
   "24": {
-   "file": "24-to-26.wont",
-   "size": 1147048,
-   "sum": "852cf81341baabdeefb26ec4ce9bd3fda85de84ebacb055f210b83b530a7281f",
+   "file": "24-to-27.wont",
+   "size": 1149855,
+   "sum": "4476a4039bdecd2c8f381bee9f462a19ec7a57d6eede782101a60bed98b6d20c",
    "of": "5547bfc39b175ec3529a78934d696d9304feb1e96939360a88914c97bf0f6b7b"
   },
   "23": {
-   "file": "23-to-26.wont",
-   "size": 1250170,
-   "sum": "db56173c2f788dde8648f043aaa5d099db9e10c538e0f9eda5c8a146c7a691ea",
+   "file": "23-to-27.wont",
+   "size": 1253401,
+   "sum": "41895bcbdc960f85cfec29d56ac842ce7d1172fb8faba7d9814d90fb0447b2b2",
    "of": "54459952f73db33632db9c8c05345c494c11428a4a5fafe8300d7dc3cf906ed4"
-  },
-  "22": {
-   "file": "22-to-26.wont",
-   "size": 1250189,
-   "sum": "c0a9a58239de091d53f8276396df0c5f5c2864ee20a4f06efe770c11c19af9a5",
-   "of": "bfd599aee31bedd1bff7174d80f6ed63b3ce2361ae7413f1d5ca4303718443f6"
   }
  }
 }
