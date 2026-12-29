@@ -1,45 +1,41 @@
 {
- "code": 29,
- "name": "1.9.10",
+ "code": 30,
+ "name": "2.0",
  "min": 26,
  "news": [
-  "Start fresh, at the end of Settings. Clear everything, or only your habits, goals, routines, food or bucket list.",
-  "Fixed: “take surf off my bucket list” takes it off, and Today no longer nags about it.",
-  "Fixed: 10.000 steps are ten thousand, and “1.5 km swim” stays 1.5 km.",
-  "Fixed: eggs with salt and pepper no longer come with a whole pepper.",
-  "Fixed: From a picture reads dates, big numbers, recipes and workouts better.",
-  "Fixed: “8 8 8” in a routine is three sets, not step 8.",
-  "Fixed: Start fresh with Everything is like the first day again, settings too. What you unlocked stays, unless you tick it."
+  "Bucket list: hold a card and drag it to Manny, and it is off your list. Drag it out of a category, or pick a few and move them together.",
+  "Tap the label of a category to change its name.",
+  "Start fresh keeps your stamps and what you unlocked, unless you tick them."
  ],
  "app": {
-  "file": "Wont-1.9.10-29.apk",
-  "size": 97742878,
-  "sum": "6bcbbb7a411d9a7b57ddb36069a7b98433f417ad315db2020def33f0102d2229"
+  "file": "Wont-2.0-30.apk",
+  "size": 97746650,
+  "sum": "5bee75b63498bf03692f56482fd952285e68ab1b301b393f4dfc5c9cbe1f9745"
  },
  "small": {
+  "29": {
+   "file": "29-to-30.wont",
+   "size": 949405,
+   "sum": "38d748b06e59e3b258c3f8aee87975f177843cfa6e4a72fb796128ec591e54e8",
+   "of": "6bcbbb7a411d9a7b57ddb36069a7b98433f417ad315db2020def33f0102d2229"
+  },
   "28": {
-   "file": "28-to-29.wont",
-   "size": 945721,
-   "sum": "d8e1da6953af29872c1989177220b8f1ee9106e78e4129f1d6845808ff163c55",
+   "file": "28-to-30.wont",
+   "size": 949404,
+   "sum": "19c66b3a62af3e0a4071ef90506db5965502d31d51d7626c063a7ad620efb430",
    "of": "7a46f1eb10866cba1438128c5bf3e6a6080540b9a51d6de992028f6acb278f1b"
   },
   "27": {
-   "file": "27-to-29.wont",
-   "size": 1105305,
-   "sum": "af3485ce416b5311d269d66df3be434e4922e69fd159635b48c2d485d5fd0c29",
+   "file": "27-to-30.wont",
+   "size": 1109094,
+   "sum": "f6fee1a9ae9b018bc510c3c4b8a535d104b6c4cc50a2307706f05cd23808d18f",
    "of": "fa96518daa28aac72296bba182c76a1bbad3b5a7fbbb205828f2b4e648681cec"
   },
   "26": {
-   "file": "26-to-29.wont",
-   "size": 1105305,
-   "sum": "7955139043c4ca231dbede9efd89a547ac8c63829df42a56a7da9ad6e2dd214a",
+   "file": "26-to-30.wont",
+   "size": 1109097,
+   "sum": "38d0cea00cb8cdf6d97b676f5892bf8a742f2f1a2c3cc6116e1afc53d500c7d8",
    "of": "13a1e8392eedb13ff6c970af7d7d612deec5c8b4f5d28daf0d06d5a8962e3d38"
-  },
-  "25": {
-   "file": "25-to-29.wont",
-   "size": 1105306,
-   "sum": "83be5b051780957348ebe23fcd046ce79f58cacf138aab50fca5c7751f564581",
-   "of": "ffa52661d8f69c21144587116cdd605ae568a19e0450fcee16e29c318558adab"
   }
  }
 }
