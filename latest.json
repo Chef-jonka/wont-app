@@ -1,44 +1,70 @@
 {
- "code": 28,
- "name": "1.9.10",
+ "code": 33,
+ "name": "2.0",
  "min": 26,
  "news": [
-  "Start fresh, at the end of Settings. Clear everything, or only your habits, goals, routines, food or bucket list.",
-  "Fixed: “take surf off my bucket list” takes it off, and Today no longer nags about it.",
-  "Fixed: 10.000 steps are ten thousand, and “1.5 km swim” stays 1.5 km.",
-  "Fixed: eggs with salt and pepper no longer come with a whole pepper.",
-  "Fixed: From a picture reads dates, big numbers, recipes and workouts better.",
-  "Fixed: “8 8 8” in a routine is three sets, not step 8."
+  "Bucket list: hold a card and drag it to Manny, and it is off your list. Drag it out of a category, or pick a few and move them together.",
+  "Tap the label of a category to change its name.",
+  "Start fresh keeps your stamps and what you unlocked, unless you tick them.",
+  "Goals stand under their group now. Tap the small picture at the top for tiles or hills.",
+  "Each step of a goal can have its own note.",
+  "Today: everything you do moves Manny now, also what you do a few times a week. The week has its own count next to today’s.",
+  "Goals on Today stand under their groups, and late in the evening Manny gets cross if something is still open.",
+  "New in Food, under Goal: your weight next to your calories. Say what you want to weigh, add body fat if you like, and weigh in about once a week. Whoever has a weight goal finds it there already."
  ],
  "app": {
-  "file": "Wont-1.9.10-28.apk",
-  "size": 97742002,
-  "sum": "7a46f1eb10866cba1438128c5bf3e6a6080540b9a51d6de992028f6acb278f1b"
+  "file": "Wont-2.0-33.apk",
+  "size": 97780438,
+  "sum": "6ad96e63279d4684aca2213c5700cfceb44f50aa8b1aa770698ed4e4ec5a6049"
  },
  "small": {
   "27": {
-   "file": "27-to-28.wont",
-   "size": 1104607,
-   "sum": "d77a9b66070e436a3487f128cf90b11812198ebe35a03125a6e1fcc40fb90b83",
+   "file": "27-to-33.wont",
+   "size": 1143051,
+   "sum": "5be3f7124e75b268a6d0666ca0663dd2b1a09436efb5e67991fd7ca664096d88",
    "of": "fa96518daa28aac72296bba182c76a1bbad3b5a7fbbb205828f2b4e648681cec"
   },
   "26": {
-   "file": "26-to-28.wont",
-   "size": 1104611,
-   "sum": "7a4d178437ae62b351643321c09ca02cda14a5db934a69c6951c52b9451b9fbe",
+   "file": "26-to-33.wont",
+   "size": 1143054,
+   "sum": "f954f84c8576b95e44949188549501929fb178e1190c2663f0f6e04979f898f7",
    "of": "13a1e8392eedb13ff6c970af7d7d612deec5c8b4f5d28daf0d06d5a8962e3d38"
   },
-  "25": {
-   "file": "25-to-28.wont",
-   "size": 1104609,
-   "sum": "0d14b86987dbbe2f6c1264eacc042336f23b283bfea8cb440cb554e6dbf26771",
-   "of": "ffa52661d8f69c21144587116cdd605ae568a19e0450fcee16e29c318558adab"
-  },
   "24": {
-   "file": "24-to-28.wont",
-   "size": 1152846,
-   "sum": "cda07a624a9e494f2f69f30041cd58b2a84f1ff9b7dce08e69d2d49948e0a6c2",
+   "file": "24-to-33.wont",
+   "size": 1191708,
+   "sum": "05f5ad987cee3ae890fb4fd471d3c38fc16884e65004236fafb4e01ce8d536ca",
    "of": "5547bfc39b175ec3529a78934d696d9304feb1e96939360a88914c97bf0f6b7b"
+  },
+  "23": {
+   "file": "23-to-33.wont",
+   "size": 1295023,
+   "sum": "11bb971635d984646fd66943a5669c16d572f949625f1ec1306e4c5bf63cfd6c",
+   "of": "54459952f73db33632db9c8c05345c494c11428a4a5fafe8300d7dc3cf906ed4"
+  },
+  "32": {
+   "file": "32-to-33.wont",
+   "size": 1143045,
+   "sum": "c55c1297f60c289df0c384530535b01445435a534ff55a29cd66377be48f4caa",
+   "of": "9ff88c07af4295b6bc5399ca5949ee71fa82a82e068cfe7bd67c5400ea6eb953"
+  },
+  "30": {
+   "file": "30-to-33.wont",
+   "size": 1143047,
+   "sum": "232c097bbb6ee3b652ec358fcae5a9f5141b319bad89dba3f1842865f48105d9",
+   "of": "5bee75b63498bf03692f56482fd952285e68ab1b301b393f4dfc5c9cbe1f9745"
+  },
+  "29": {
+   "file": "29-to-33.wont",
+   "size": 1143045,
+   "sum": "5359e0e4ce5a2fbe2fc08bf8c2e22f80808ac412e06645dba7df2bab5737c86e",
+   "of": "6bcbbb7a411d9a7b57ddb36069a7b98433f417ad315db2020def33f0102d2229"
+  },
+  "28": {
+   "file": "28-to-33.wont",
+   "size": 1143044,
+   "sum": "c9abe1b64c64648c82b47faf7b18e46a3d2ca6ea5d7046e8b011f5d4712582b9",
+   "of": "7a46f1eb10866cba1438128c5bf3e6a6080540b9a51d6de992028f6acb278f1b"
   }
  }
 }
