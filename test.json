@@ -18,6 +18,30 @@
   "sum": "6ad96e63279d4684aca2213c5700cfceb44f50aa8b1aa770698ed4e4ec5a6049"
  },
  "small": {
+  "27": {
+   "file": "27-to-33.wont",
+   "size": 1143051,
+   "sum": "5be3f7124e75b268a6d0666ca0663dd2b1a09436efb5e67991fd7ca664096d88",
+   "of": "fa96518daa28aac72296bba182c76a1bbad3b5a7fbbb205828f2b4e648681cec"
+  },
+  "26": {
+   "file": "26-to-33.wont",
+   "size": 1143054,
+   "sum": "f954f84c8576b95e44949188549501929fb178e1190c2663f0f6e04979f898f7",
+   "of": "13a1e8392eedb13ff6c970af7d7d612deec5c8b4f5d28daf0d06d5a8962e3d38"
+  },
+  "24": {
+   "file": "24-to-33.wont",
+   "size": 1191708,
+   "sum": "05f5ad987cee3ae890fb4fd471d3c38fc16884e65004236fafb4e01ce8d536ca",
+   "of": "5547bfc39b175ec3529a78934d696d9304feb1e96939360a88914c97bf0f6b7b"
+  },
+  "23": {
+   "file": "23-to-33.wont",
+   "size": 1295023,
+   "sum": "11bb971635d984646fd66943a5669c16d572f949625f1ec1306e4c5bf63cfd6c",
+   "of": "54459952f73db33632db9c8c05345c494c11428a4a5fafe8300d7dc3cf906ed4"
+  },
   "32": {
    "file": "32-to-33.wont",
    "size": 1143045,
