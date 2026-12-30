@@ -1,5 +1,5 @@
 {
- "code": 32,
+ "code": 33,
  "name": "2.0",
  "min": 26,
  "news": [
@@ -9,37 +9,38 @@
   "Goals stand under their group now. Tap the small picture at the top for tiles or hills.",
   "Each step of a goal can have its own note.",
   "Today: everything you do moves Manny now, also what you do a few times a week. The week has its own count next to today’s.",
-  "Goals on Today stand under their groups, and late in the evening Manny gets cross if something is still open."
+  "Goals on Today stand under their groups, and late in the evening Manny gets cross if something is still open.",
+  "New in Food, under Goal: your weight next to your calories. Say what you want to weigh, add body fat if you like, and weigh in about once a week. Whoever has a weight goal finds it there already."
  ],
  "app": {
-  "file": "Wont-2.0-32.apk",
-  "size": 97758086,
-  "sum": "9ff88c07af4295b6bc5399ca5949ee71fa82a82e068cfe7bd67c5400ea6eb953"
+  "file": "Wont-2.0-33.apk",
+  "size": 97780438,
+  "sum": "6ad96e63279d4684aca2213c5700cfceb44f50aa8b1aa770698ed4e4ec5a6049"
  },
  "small": {
+  "32": {
+   "file": "32-to-33.wont",
+   "size": 1143045,
+   "sum": "c55c1297f60c289df0c384530535b01445435a534ff55a29cd66377be48f4caa",
+   "of": "9ff88c07af4295b6bc5399ca5949ee71fa82a82e068cfe7bd67c5400ea6eb953"
+  },
   "30": {
-   "file": "30-to-32.wont",
-   "size": 1120696,
-   "sum": "825ea7cf35cf9e5062720c6647a6fc670a67ff1eb0337db67ca850bdf83d5a43",
+   "file": "30-to-33.wont",
+   "size": 1143047,
+   "sum": "232c097bbb6ee3b652ec358fcae5a9f5141b319bad89dba3f1842865f48105d9",
    "of": "5bee75b63498bf03692f56482fd952285e68ab1b301b393f4dfc5c9cbe1f9745"
   },
   "29": {
-   "file": "29-to-32.wont",
-   "size": 1120694,
-   "sum": "6358dc7c8abcfdcd01ebede8aa8300f23b58b8c5cfcdf6e25da073304648f078",
+   "file": "29-to-33.wont",
+   "size": 1143045,
+   "sum": "5359e0e4ce5a2fbe2fc08bf8c2e22f80808ac412e06645dba7df2bab5737c86e",
    "of": "6bcbbb7a411d9a7b57ddb36069a7b98433f417ad315db2020def33f0102d2229"
   },
   "28": {
-   "file": "28-to-32.wont",
-   "size": 1120692,
-   "sum": "074637a552e636887e463494ecdc6558f73785b03875fb566ffa24f69827f742",
+   "file": "28-to-33.wont",
+   "size": 1143044,
+   "sum": "c9abe1b64c64648c82b47faf7b18e46a3d2ca6ea5d7046e8b011f5d4712582b9",
    "of": "7a46f1eb10866cba1438128c5bf3e6a6080540b9a51d6de992028f6acb278f1b"
-  },
-  "27": {
-   "file": "27-to-32.wont",
-   "size": 1120702,
-   "sum": "aa3b11a62d73441b11e3ee5931d0c5f185cdbe70817a969d3345e9c52d8593d3",
-   "of": "fa96518daa28aac72296bba182c76a1bbad3b5a7fbbb205828f2b4e648681cec"
   }
  }
 }
