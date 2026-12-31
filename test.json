@@ -1,41 +1,41 @@
 {
- "code": 34,
- "name": "2.1",
+ "code": 35,
+ "name": "2.2",
  "min": 26,
  "news": [
-  "Say a recipe: tap the microphone, say “I want to build a recipe” and what goes in. When you say “that’s it”, it is there to check, with a name and all the numbers.",
-  "The food search finds 35,800 products from shops now, 9,800 of them from Bulgaria. You can type in Bulgarian too.",
-  "You can also add to a recipe by voice: there is a microphone where the ingredients are."
+  "Say “I ate” or “I just had” and it goes to today. Say “a recipe with” or “make a meal” and it is saved as one. If you don’t say which, Wont asks before it saves anything.",
+  "Wont understands food by voice better, also with an accent.",
+  "The food search knows 140 more everyday foods, like frozen berries, and 56,000 products from shops. A word too many no longer hides what you look for."
  ],
  "app": {
-  "file": "Wont-2.1-34.apk",
-  "size": 99121992,
-  "sum": "b727882eb4f73094a0851981f3e88afa161977c358f66ae71d094aaa5fe7d33d"
+  "file": "Wont-2.2-35.apk",
+  "size": 99843404,
+  "sum": "b8bb2c0201f5e07ab184f0978020c0bbfae5de2fd8d30ce2c85f7fba6b191300"
  },
  "small": {
+  "34": {
+   "file": "34-to-35.wont",
+   "size": 3042688,
+   "sum": "157dc83506f5a24e7e81dc859c822bf36228d3cdb3cda68cd18cea541ab25036",
+   "of": "b727882eb4f73094a0851981f3e88afa161977c358f66ae71d094aaa5fe7d33d"
+  },
   "33": {
-   "file": "33-to-34.wont",
-   "size": 2329233,
-   "sum": "60ae1940b2e1efad63330fe6f604c528b216ce73d81d3b446e8931fe45809164",
+   "file": "33-to-35.wont",
+   "size": 3050867,
+   "sum": "fd81112db01c7548b89556a2049d9b00d02a7bd02d05b62c666a9dba0f420edc",
    "of": "6ad96e63279d4684aca2213c5700cfceb44f50aa8b1aa770698ed4e4ec5a6049"
   },
   "32": {
-   "file": "32-to-34.wont",
-   "size": 2492880,
-   "sum": "6477cccff0a85f285215b2edb245f65529159c81d17f285e58a24e2301ef369b",
+   "file": "32-to-35.wont",
+   "size": 3214526,
+   "sum": "13eb40c45ff2d894f1ef1fc7f9ccdba6ffce7962363aa80ec23a9f86ccf113da",
    "of": "9ff88c07af4295b6bc5399ca5949ee71fa82a82e068cfe7bd67c5400ea6eb953"
   },
   "30": {
-   "file": "30-to-34.wont",
-   "size": 2492891,
-   "sum": "da59ff0b2042d2d7ac05e4850d262917fcc632ddbd5cb8bee02b7632caecc3db",
+   "file": "30-to-35.wont",
+   "size": 3214535,
+   "sum": "f32631b325f813113a7d9598dd83e629d05526c88cc32ad8b7abc3687dc68a4e",
    "of": "5bee75b63498bf03692f56482fd952285e68ab1b301b393f4dfc5c9cbe1f9745"
-  },
-  "29": {
-   "file": "29-to-34.wont",
-   "size": 2492883,
-   "sum": "7a0e4e75c5c999e1bc0d3e9a9cf8ea9042ef57a5b2f24125274123069a8e5372",
-   "of": "6bcbbb7a411d9a7b57ddb36069a7b98433f417ad315db2020def33f0102d2229"
   }
  }
 }
